@@ -18,3 +18,8 @@
 ## New listing/ Edit listing page
 
 ![image](https://user-images.githubusercontent.com/111306158/226490251-6a884281-cea9-41a0-ae92-42da542c1d85.png)
+
+## Review
+
+![image](https://user-images.githubusercontent.com/111306158/226752561-0cbb0d9f-14d9-417f-b674-8e32026157bb.png)
+
