@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/111306158/226480955-7fca918f-5cae-4648-bb92-6dd5440123fd.png)
+![image](https://user-images.githubusercontent.com/111306158/226490697-b8c2def1-650b-4008-b78d-3cc7eeac9350.png)
 
 
 Table users {
@@ -14,6 +14,7 @@ Table car_listings {
   make VARCHAR
   model VARCHAR
   year INT
+  price INT
   trim VARCHAR
   body_type VARCHAR
   exterior_color VARCHAR
